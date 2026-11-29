@@ -1,0 +1,5 @@
+variant,final_reward_mean_last_100,final_reward_std_across_seeds,steps_to_first_reward_475_mean,steps_to_first_reward_475_std,seeds_reaching_reward_475,steps_to_100_episode_mean_475_mean,steps_to_100_episode_mean_475_std,seeds_solving_100_episode_mean
+base,191.21,79.94211468306302,4870.0,0.0,1,,,0
+mejorado,251.60666666666665,35.40037617502579,8670.5,6663.067199120837,2,,,0
+n_step,287.07,3.851090754578498,4368.666666666667,581.6066826759587,3,,,0
+n_step_dueling,289.84666666666664,3.7861105812341735,6251.666666666667,726.182024931307,3,,,0

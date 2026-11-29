@@ -1,0 +1,12 @@
+{
+  "learning_rate": 0.0001,
+  "epsilon_frames": 3000,
+  "max_steps": 30000,
+  "selection_metric": "mean reward over the final 100 training episodes",
+  "mean_reward_last_100": 261.905,
+  "std_reward_across_tuning_seeds": 4.8153971798803905,
+  "tuning_seeds": [
+    7,
+    17
+  ]
+}

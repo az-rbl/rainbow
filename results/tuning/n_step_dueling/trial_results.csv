@@ -1,0 +1,13 @@
+variant,n_steps,learning_rate,epsilon_frames,seed,environment_steps,final_reward_mean_last_100,run_csv,log_file
+n_step_dueling,2,0.0001,3000,7,30000,288.47,results/tuning/n_step_dueling/runs/n-2_lr-0.0001_seed-7.csv,results/tuning/n_step_dueling/logs/n-2_lr-0.0001_seed-7.log
+n_step_dueling,2,0.0001,3000,17,30000,284.47,results/tuning/n_step_dueling/runs/n-2_lr-0.0001_seed-17.csv,results/tuning/n_step_dueling/logs/n-2_lr-0.0001_seed-17.log
+n_step_dueling,2,0.0003,3000,7,30000,241.14,results/tuning/n_step_dueling/runs/n-2_lr-0.0003_seed-7.csv,results/tuning/n_step_dueling/logs/n-2_lr-0.0003_seed-7.log
+n_step_dueling,2,0.0003,3000,17,30000,275.34,results/tuning/n_step_dueling/runs/n-2_lr-0.0003_seed-17.csv,results/tuning/n_step_dueling/logs/n-2_lr-0.0003_seed-17.log
+n_step_dueling,3,0.0001,3000,7,30000,236.56,results/tuning/n_step_dueling/runs/n-3_lr-0.0001_seed-7.csv,results/tuning/n_step_dueling/logs/n-3_lr-0.0001_seed-7.log
+n_step_dueling,3,0.0001,3000,17,30000,283.93,results/tuning/n_step_dueling/runs/n-3_lr-0.0001_seed-17.csv,results/tuning/n_step_dueling/logs/n-3_lr-0.0001_seed-17.log
+n_step_dueling,3,0.0003,3000,7,30000,274.76,results/tuning/n_step_dueling/runs/n-3_lr-0.0003_seed-7.csv,results/tuning/n_step_dueling/logs/n-3_lr-0.0003_seed-7.log
+n_step_dueling,3,0.0003,3000,17,30000,286.49,results/tuning/n_step_dueling/runs/n-3_lr-0.0003_seed-17.csv,results/tuning/n_step_dueling/logs/n-3_lr-0.0003_seed-17.log
+n_step_dueling,5,0.0001,3000,7,30000,287.14,results/tuning/n_step_dueling/runs/n-5_lr-0.0001_seed-7.csv,results/tuning/n_step_dueling/logs/n-5_lr-0.0001_seed-7.log
+n_step_dueling,5,0.0001,3000,17,30000,289.64,results/tuning/n_step_dueling/runs/n-5_lr-0.0001_seed-17.csv,results/tuning/n_step_dueling/logs/n-5_lr-0.0001_seed-17.log
+n_step_dueling,5,0.0003,3000,7,30000,284.55,results/tuning/n_step_dueling/runs/n-5_lr-0.0003_seed-7.csv,results/tuning/n_step_dueling/logs/n-5_lr-0.0003_seed-7.log
+n_step_dueling,5,0.0003,3000,17,30000,288.65,results/tuning/n_step_dueling/runs/n-5_lr-0.0003_seed-17.csv,results/tuning/n_step_dueling/logs/n-5_lr-0.0003_seed-17.log

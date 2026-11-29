@@ -1,0 +1,13 @@
+variant,n_steps,learning_rate,epsilon_frames,seed,environment_steps,final_reward_mean_last_100,run_csv,log_file
+n_step,2,0.0001,3000,7,30000,277.83,results/tuning/n_step/runs/n-2_lr-0.0001_seed-7.csv,results/tuning/n_step/logs/n-2_lr-0.0001_seed-7.log
+n_step,2,0.0001,3000,17,30000,282.33,results/tuning/n_step/runs/n-2_lr-0.0001_seed-17.csv,results/tuning/n_step/logs/n-2_lr-0.0001_seed-17.log
+n_step,2,0.0003,3000,7,30000,200.97,results/tuning/n_step/runs/n-2_lr-0.0003_seed-7.csv,results/tuning/n_step/logs/n-2_lr-0.0003_seed-7.log
+n_step,2,0.0003,3000,17,30000,277.98,results/tuning/n_step/runs/n-2_lr-0.0003_seed-17.csv,results/tuning/n_step/logs/n-2_lr-0.0003_seed-17.log
+n_step,3,0.0001,3000,7,30000,183.29,results/tuning/n_step/runs/n-3_lr-0.0001_seed-7.csv,results/tuning/n_step/logs/n-3_lr-0.0001_seed-7.log
+n_step,3,0.0001,3000,17,30000,289.32,results/tuning/n_step/runs/n-3_lr-0.0001_seed-17.csv,results/tuning/n_step/logs/n-3_lr-0.0001_seed-17.log
+n_step,3,0.0003,3000,7,30000,284.77,results/tuning/n_step/runs/n-3_lr-0.0003_seed-7.csv,results/tuning/n_step/logs/n-3_lr-0.0003_seed-7.log
+n_step,3,0.0003,3000,17,30000,287.02,results/tuning/n_step/runs/n-3_lr-0.0003_seed-17.csv,results/tuning/n_step/logs/n-3_lr-0.0003_seed-17.log
+n_step,5,0.0001,3000,7,30000,214.15,results/tuning/n_step/runs/n-5_lr-0.0001_seed-7.csv,results/tuning/n_step/logs/n-5_lr-0.0001_seed-7.log
+n_step,5,0.0001,3000,17,30000,160.59,results/tuning/n_step/runs/n-5_lr-0.0001_seed-17.csv,results/tuning/n_step/logs/n-5_lr-0.0001_seed-17.log
+n_step,5,0.0003,3000,7,30000,291.77,results/tuning/n_step/runs/n-5_lr-0.0003_seed-7.csv,results/tuning/n_step/logs/n-5_lr-0.0003_seed-7.log
+n_step,5,0.0003,3000,17,30000,293.18,results/tuning/n_step/runs/n-5_lr-0.0003_seed-17.csv,results/tuning/n_step/logs/n-5_lr-0.0003_seed-17.log

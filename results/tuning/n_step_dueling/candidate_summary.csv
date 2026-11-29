@@ -1,0 +1,7 @@
+variant,n_steps,learning_rate,epsilon_frames,mean_reward_last_100,std_reward_across_tuning_seeds,tuning_seeds
+n_step_dueling,5,0.0001,3000,288.39,1.7677669529663689,7 17
+n_step_dueling,5,0.0003,3000,286.6,2.899137802864821,7 17
+n_step_dueling,2,0.0001,3000,286.47,2.8284271247461903,7 17
+n_step_dueling,3,0.0003,3000,280.625,8.294362543318215,7 17
+n_step_dueling,3,0.0001,3000,260.245,33.49564822480676,7 17
+n_step_dueling,2,0.0003,3000,258.24,24.183051916579917,7 17
